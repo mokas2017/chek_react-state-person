@@ -1,28 +1,42 @@
-# React Checkpoint: Class Component + Timer
+# 👤 React State Person – Profil avec Composant de Classe
 
-This project follows the Create React App (CRA) structure and scripts and implements the required features:
+Ce projet est une simple application React qui démontre l'utilisation des **composants basés sur des classes**, la **gestion d'état locale**, et le **cycle de vie des composants**. Il a été réalisé dans le cadre d'un exercice de contrôle pour apprendre à manipuler l'état et les événements dans React.
 
-- App.js converted to a class-based component
-- `state` includes a `person` object `{ fullName, bio, imgSrc, profession }`
-- `shows` boolean to toggle visibility of the profile
-- A live field shows the time interval since the component was mounted (via lifecycle + `setInterval`)
-- Well-commented code to explain each part
+## 🚀 Fonctionnalités
 
-## How to run
+- Affichage d’un **profil utilisateur** (nom, bio, image, profession)
+- **Bouton toggle** pour afficher/masquer le profil
+- **Compteur de temps** écoulé depuis le montage du composant
+- Utilisation de `setInterval` et `componentDidMount` pour gérer le temps
+- Composant écrit en **JavaScript avec React (sans TypeScript)**
 
-```bash
-# From the project root
+## 🛠️ Technologies utilisées
+
+- React (via `create-react-app`)
+- JavaScript (ES6+)
+- CSS de base
+
+## 📦 Installation
+
+1. Clone le dépôt :
+   ```bash
+   git clone https://github.com/mokas2017/chek_react-state-person.git
+   cd chek_react-state-person
+- Installe les dépendances :
 npm install
+- Démarre le serveur de développement :
 npm start
-```
-
-- App runs at http://localhost:3000
-- Build with `npm run build`
-
-## File Highlights
-- `src/App.js`: Class-based component with state, toggle button, and mount timer
-- `src/index.js`: React 18 `createRoot` bootstrap
-- `src/App.css`: Minimal styling
-
-## Notes
-- This repo uses `react-scripts@5` to mirror CRA. If you prefer Vite or Next.js, you can migrate easily later.
+📁 Structure du projetchek_react-state-person/
+├── public/
+├── src/
+│   ├── App.js        # Composant principal basé sur une classe
+│   ├── index.js      # Point d'entrée de l'application
+│   └── App.css       # Styles de base
+├── package.json
+└── README.md
+🧠 Concepts React abordés- Composants de classe (class App extends React.Component)
+- Méthodes du cycle de vie (componentDidMount, componentWillUnmount)
+- setState() pour la mise à jour de l’état
+- setInterval() pour le suivi du temps
+- Conditionnel d’affichage avec this.state.show
+📸 AperçuLors du lancement, l’utilisateur peut cliquer sur un bouton pour afficher ou masquer le profil. Un compteur en bas de page indique le nombre de secondes écoulées depuis que le composant a été monté.
