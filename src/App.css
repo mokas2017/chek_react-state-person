@@ -1,0 +1,58 @@
+/* Simple styles for the profile card and layout */
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f6f7fb;
+  padding: 2rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  padding: 2rem;
+  max-width: 640px;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e5e7eb;
+}
+
+.title {
+  margin: 0;
+}
+
+.meta { color: #6b7280; margin-top: 0.25rem; }
+
+.bio { margin-top: 1rem; line-height: 1.6; }
+
+.actions { margin-top: 1.25rem; display: flex; gap: 0.75rem; align-items: center; }
+
+button.toggle {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button.toggle:hover { background: #1d4ed8; }
+
+.timer {
+  font-variant-numeric: tabular-nums;
+  color: #374151;
+}
